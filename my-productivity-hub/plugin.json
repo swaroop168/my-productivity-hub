@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "gb468sb7zn@privaterelay.appleid.com",
+    "name": "Swaroop"
+  },
+  "description": "A practical personal AI assistant for tasks, time planning, email drafts, quizzes, language practice, and study organization.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Help me organize today's tasks and create a realistic schedule.",
+          "Draft a professional email for me.",
+          "Quiz me on a topic, or help me study and practice a language."
+        ],
+        "developerName": "Swaroop",
+        "displayName": "My Productivity Hub",
+        "longDescription": "A friendly, practical productivity assistant for organizing tasks and time, drafting copy-ready emails, generating interactive quizzes, practicing languages, and turning study material into notes and revision plans.",
+        "shortDescription": "Plan, write, study, and learn"
+      }
+    }
+  },
+  "keywords": [
+    "productivity",
+    "tasks",
+    "planning",
+    "email",
+    "study",
+    "quiz",
+    "language learning"
+  ],
+  "name": "my-productivity-hub",
+  "version": "0.1.0"
+}
